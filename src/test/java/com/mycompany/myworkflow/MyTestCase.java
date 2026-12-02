@@ -29,10 +29,11 @@ public class MyTestCase
     	driver.get("https://www.google.com");
     	String actualTitle = driver.getTitle();
     	
-    	System.out.println("Our Team: Jonnathan, Mumtaz, Kashyap, Ken, Sarita...");
+    	System.out.println("New plan after the first review....");
     	
-    	System.out.println("Actual Title: " + actualTitle);
-    	System.out.println("Expected Title: " + expectedTitle);
+    	System.out.println("Actual Title was: " + actualTitle);
+    	System.out.println("Expected Title is: " + expectedTitle);
+    	
     	if(actualTitle.equals(expectedTitle))
 		{
 			System.out.println("Test Passed!");
